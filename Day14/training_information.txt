@@ -1,0 +1,4 @@
+[INFO] - Epoch: 0 | Train Loss: 0.4093 | Val Loss: 0.0595  
+[INFO] - Epoch: 1 | Train Loss: 0.0324 | Val Loss: 0.0437
+[INFO] - Epoch: 2 | Train Loss: 0.0151 | Val Loss: 0.0423
+[INFO] - Test Loss: 0.0285 | Test Accuracy: 0.9906
